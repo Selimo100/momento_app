@@ -92,7 +92,7 @@ struct SettingsView: View {
                                 Spacer()
 
                                 if moment.isLocked {
-                                    Button("Force Ready") {
+                                    Button("Open Now") {
                                         moment.unlockDate = Calendar.current.date(byAdding: .second, value: -1, to: .now)
                                         moment.updatedAt = .now
                                         try? context.save()
@@ -107,9 +107,9 @@ struct SettingsView: View {
                         }
                     }
                 } header: {
-                    Text("Developer")
+                    Text("Time Capsules")
                 } footer: {
-                    Text("Force a locked time capsule to become ready to reopen without waiting for the unlock date.")
+                    Text("Tap Open Now to unseal a capsule straight away, without waiting for its unlock date.")
                 }
 
                 Section {

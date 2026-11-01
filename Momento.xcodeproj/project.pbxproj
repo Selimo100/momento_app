@@ -11,6 +11,7 @@
 		0C933F4C0878F7A4EF8EC03B /* PhotoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E31E148F6A27ED26E5585B07 /* PhotoDetailView.swift */; };
 		0CFA640159B39AAFBC90840F /* ImageLoadingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AB5344D6A19691E8B577220 /* ImageLoadingService.swift */; };
 		0E6D54981CCF13717D751C94 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6D9E8A0AF36F1CA725857AE5 /* Assets.xcassets */; };
+		B2C3D4E5F60718293A4B5C6D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* PrivacyInfo.xcprivacy */; };
 		1092EDC3BD08BD45130CBF01 /* BeforeAfterLayoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 438F960BFF877590914C82FE /* BeforeAfterLayoutView.swift */; };
 		12220AF2DEE3084486BF20F6 /* MomentCompletionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650E3B8B78AFDCB911E9BE89 /* MomentCompletionCard.swift */; };
 		14D3398444C6C13ABEEF26C8 /* LayoutTypePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A6FCCCE3572564D5D52048 /* LayoutTypePicker.swift */; };
@@ -90,6 +91,7 @@
 		664AFB55955624CCC1BD44AA /* TimelinePhotoLayoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelinePhotoLayoutView.swift; sourceTree = "<group>"; };
 		66751BE19AA6EA0DE2F1610A /* PhotoThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoThumbnailView.swift; sourceTree = "<group>"; };
 		6722583BC10B1C2B4A9529D4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A4B5C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		6D9E8A0AF36F1CA725857AE5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		71033A062913E7FB3EEFD925 /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
 		73154F86B6F326CF16834EDC /* ContactPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactPickerView.swift; sourceTree = "<group>"; };
@@ -258,6 +260,7 @@
 			children = (
 				6722583BC10B1C2B4A9529D4 /* Info.plist */,
 				B97928D67AC3C4F9A7719468 /* MomentsApp.swift */,
+				A1B2C3D4E5F60718293A4B5C /* PrivacyInfo.xcprivacy */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -347,6 +350,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				0E6D54981CCF13717D751C94 /* Assets.xcassets in Resources */,
+				B2C3D4E5F60718293A4B5C6D /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -422,7 +426,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = 4JP5T76ZNW;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = Momento/App/Info.plist;
@@ -445,7 +449,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = 4JP5T76ZNW;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = Momento/App/Info.plist;
